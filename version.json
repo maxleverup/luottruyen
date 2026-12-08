@@ -1,6 +1,6 @@
 {
-  "versionCode": 213,
-  "releaseNotes": "-Hỗ trợ đăng nhập tài khoản google cá nhân",
-  "apkUrl": "https://github.com/maxleverup/luottruyen/releases/download/v213/app-release.apk",
+  "versionCode": 214,
+  "releaseNotes": "-Sửa lỗi mất kết nối sau khi đăng nhập Google trên mạng 4G/Cloudflare\n-Đồng bộ lịch sử đọc truyện 2 chiều (Web <-> App)\n-Bỏ đăng nhập tài khoản khách, chỉ giữ Google và Cookie",
+  "apkUrl": "https://github.com/maxleverup/luottruyen/releases/download/v214/app-release.apk",
   "source": "https://luottruyen999.com"
 }
